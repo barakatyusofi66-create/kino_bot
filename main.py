@@ -54,4 +54,5 @@ def qidiruv_handler(message):
         bot.reply_to(message, f"❌ Kechirasiz, '{message.text}' nomli kino yoki janr bazada yo'q.\n👉 avatar, hindcha, fantastika deb yozib ko'ring!")
 
 print("Bot muvaffaqiyatli kutmoqda...")
-bot.infinity_polling()
+bot.polling(none_stop=True)
+
